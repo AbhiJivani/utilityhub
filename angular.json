@@ -23,11 +23,15 @@
             "assets": [
               {
                 "glob": "**/*",
-                "input": "public"
+                "input": "src/assets",
+                "output": "assets"
               }
             ],
             "styles": [
-              "src/styles.scss"
+              "node_modules/bootstrap/dist/css/bootstrap.min.css",
+              "src/assets/css/theme.scss",
+              "src/styles.scss",
+              "src/assets/css/responsive.scss"
             ]
           },
           "configurations": {

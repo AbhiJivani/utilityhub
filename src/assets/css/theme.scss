@@ -1,0 +1,62 @@
+
+:root{
+    --bgA:#141414;
+    --bgB:#272424;
+    --bgc:#141313;
+
+    --txA:#e7e7e7ef;
+    --txB:#666666ef;
+
+    --brA:#4b4b4b;
+}
+
+@font-face {
+    font-family: 'roboto-sami-bold';
+    src: url("../fonts/Roboto-SemiBold.ttf");
+}
+@font-face {
+    font-family: 'roboto-regular';
+    src: url("../fonts/Roboto-Regular.ttf");
+}
+
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+html,body{
+    width: 100%;
+    font-size:16px;
+    background-color: var(--bgc);    
+}
+
+h1,h2,h3,h4,h5,h6,p,div,span,li{
+    margin: 0px;
+    color: var(--txA);
+    letter-spacing: 1px;
+}
+
+a{
+    color: var(--txA) !important;
+}
+
+p,div,span,a,li,button{
+     font-family: "roboto-regular";
+}
+
+h1,h2,h3,h4,h5,h6{
+    font-family: "roboto-sami-bold";
+}
+
+h1{font-size: 2.5rem;}
+h2{font-size: 2rem;}
+h3{font-size: 1.7rem;}
+h4{font-size: 1.5rem;}
+h5{font-size: 1.2rem;}
+
+ul{
+    padding-left: 0px;
+    list-style-type: none;
+}
+

@@ -1,0 +1,65 @@
+.hero-section{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+.hero-section h1{
+    width: 50%;
+    text-align:center;
+    font-size: 3rem;
+}
+.hero-section h5{
+    font-weight: 400;
+    text-align: center;
+}
+.search-tools{
+    width: 50%;
+    border-radius: 5px;
+    padding: 0px;
+    height: 50px;
+    position: relative;
+}
+.search-tools input{
+    height: 100%;
+    width: 100%;
+    border-radius: 5px;
+    color: var(--txB);
+    background-color: var(--bgB);
+    border: 1px solid var(--brA);
+    padding:0px 60px 0px 20px;
+}
+.search-tools .searchIcon{
+    position: absolute;
+    top: 50%;
+    font-size: 1.5rem;
+    right: 0px;
+    transform: translate(-50%,-50%);
+}
+.counter-section{
+    display: flex;
+    justify-content: center;
+}
+.tool-cnt{
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid var(--brA);
+    display: flex;
+    align-items: center;
+}
+.tool-cnt i{
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+}
+.tool-content{
+    text-align: center;
+}
+.tool-content div{
+    font-size: 1.2rem;
+}
