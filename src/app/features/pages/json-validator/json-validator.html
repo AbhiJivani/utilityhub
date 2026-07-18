@@ -1,0 +1,33 @@
+<div class="container">
+
+  <h2>JSON Validator</h2>
+
+  <textarea
+    [(ngModel)]="jsonInput"
+    rows="15"
+    placeholder="Paste your JSON here">
+  </textarea>
+
+  <br><br>
+
+  <button (click)="validateJson()">
+    Validate JSON
+  </button>
+
+  <button (click)="clear()">
+    Clear
+  </button>
+
+  <div class="result">
+
+    <p *ngIf="isValid" class="success">
+      ✅ Valid JSON
+    </p>
+
+    <p *ngIf="!isValid && errorMessage" class="error">
+      ❌ {{ errorMessage }}
+    </p>
+
+  </div>
+
+</div>

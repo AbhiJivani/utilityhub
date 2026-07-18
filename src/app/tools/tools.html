@@ -7,27 +7,54 @@
             <i class="searchIcon fa-solid fa-magnifying-glass"></i>
         </div>
         <div class="counter-section text-gap">
-                <div class="tool-cnt">
-                    <i class="fa-solid fa-screwdriver-wrench"></i>
-                    <div class="tool-content">
-                        <h3>20K +</h3>
-                        <div>Tools</div>
-                    </div>
+            <div class="tool-cnt">
+                <i class="fa-solid fa-screwdriver-wrench"></i>
+                <div class="tool-content">
+                    <h3>20K +</h3>
+                    <div>Tools</div>
                 </div>
-                <div class="tool-cnt">
-                    <i class="fa-regular fa-user"></i>
-                    <div class="tool-content">
-                        <h3>200K +</h3>
-                        <div>Users</div>
-                    </div>
+            </div>
+            <div class="tool-cnt">
+                <i class="fa-regular fa-user"></i>
+                <div class="tool-content">
+                    <h3>200K +</h3>
+                    <div>Users</div>
                 </div>
-                <div class="tool-cnt">
-                    <i class="fa-regular fa-circle-check"></i>
-                    <div class="tool-content">
-                        <h3>100%</h3>
-                        <div>Free</div>
-                    </div>
+            </div>
+            <div class="tool-cnt">
+                <i class="fa-regular fa-circle-check"></i>
+                <div class="tool-content">
+                    <h3>100%</h3>
+                    <div>Free</div>
                 </div>
+            </div>
         </div>
     </div>
+    <div class="row tool-section">
+        <div class="col-12">
+            <div class="row">
+                <div class="col-12 heading">
+                    <h2>Tools</h2>
+                </div>
+            </div>
+            <div class="row row-cols-3 tools-items">
+                @for (jsonToolsItems of allToolsEvent().jsonTools; track $index) {
+                <div class="col">
+                    <div class="items" [routerLink]="jsonToolsItems.routerLink">
+                        <div class="icons"><i [class]="jsonToolsItems.icon"></i></div>
+                        <div class="title">
+                            <h3>{{jsonToolsItems.title}}</h3>
+                        </div>
+                        <div class="description">
+                            <p>{{jsonToolsItems.description}}</p>
+                        </div>
+                    </div>
+                </div>
+                }
+
+            </div>
+        </div>
+    </div>
+
 </div>
+<router-outlet></router-outlet>

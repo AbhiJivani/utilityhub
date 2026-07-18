@@ -2,6 +2,7 @@
     position:fixed;
     top: 0px;
     left: 0px;
+    z-index: 100;
 }
 .navigation{
     height: 55px;
@@ -10,8 +11,16 @@
 }
 
 .nav{
+    height: 100%;
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 20px;
+    cursor: pointer;
+}
+li.active{
+    background-color: var(--hover-bg-color);
+}
+.active *{
+    color: var(--hover-color);
 }
